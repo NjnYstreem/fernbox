@@ -4,7 +4,7 @@
   <p><strong>Your own cloud, from the ground up.</strong></p>
   <p>Turn a computer you already own into a private cloud.<br/>Learn the setup, run the server, and access your files from anywhere on your private network.</p>
   <p>
-    <img alt="Version 0.1.0 beta 1" src="https://img.shields.io/badge/version-0.1.0--beta.1-657b62?style=flat-square" />
+    <img alt="Version 0.1.0 beta 2" src="https://img.shields.io/badge/version-0.1.0--beta.2-657b62?style=flat-square" />
     <img alt="Node.js 22.16+" src="https://img.shields.io/badge/Node.js-22.16%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
     <img alt="Debian 13" src="https://img.shields.io/badge/Debian-13-A81D33?style=flat-square&logo=debian&logoColor=white" />
     <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
@@ -34,7 +34,7 @@ The project is designed for learning as much as everyday file management.
 
 ## Contents
 
-[What Fernbox offers](#features) · [Architecture](#how-it-works) · [Requirements & installation](#build-your-own-cloud) · [Using your cloud](#using-your-cloud) · [Maintenance](#everyday-maintenance) · [Troubleshooting](#quick-troubleshooting) · [Documentation](#documentation) · [Development](#development--validation)
+[What Fernbox offers](#features) · [Screenshots](#application-screenshots) · [Architecture](#how-it-works) · [Requirements & installation](#build-your-own-cloud) · [Using your cloud](#using-your-cloud) · [Maintenance](#everyday-maintenance) · [Troubleshooting](#quick-troubleshooting) · [Documentation](#documentation) · [Development](#development--validation)
 
 ## Features
 
@@ -86,6 +86,41 @@ The project is designed for learning as much as everyday file management.
 </table>
 
 Fernbox retains its own minimal sage-green theme, with mobile bottom navigation, keyboard shortcuts and an immersive media viewer. No unrelated productivity apps, public sharing service, WebDAV or privileged browser terminal.
+
+## Application screenshots
+
+These are browser captures of the Fernbox v0.1.0-beta.2 frontend running against a disposable Fernbox backend with sample files. The resource readings are from the test environment, not a recommended server specification. The browser test harness forwarded API requests to the actual running server because direct browser navigation was unavailable; no simulated API values or AI-generated UI mockups were used. The mobile capture uses an emulated viewport.
+
+### Overview
+
+![Fernbox Overview with server health, storage quota, runtime and quick actions](screenshots/overview.png)
+
+### My Drive
+
+![Fernbox file manager showing folders, thumbnails and file actions](screenshots/my-drive.png)
+
+### Gallery
+
+![Fernbox gallery showing photo and video thumbnails](screenshots/gallery.png)
+
+<details>
+<summary><strong>More views: media viewer, tools and mobile</strong></summary>
+
+### Media viewer
+
+![Fernbox fullscreen photo viewer](screenshots/media-viewer.png)
+
+### Tools
+
+![Fernbox tools workspace](screenshots/tools.png)
+
+### Mobile gallery
+
+<p align="center"><img src="screenshots/mobile-gallery.png" width="340" alt="Fernbox mobile gallery and bottom navigation" /></p>
+
+</details>
+
+[Sample media credits and capture details](screenshots/README.md).
 
 ## How it works
 
@@ -421,7 +456,7 @@ fernbox/
 ├── app/              # Browser UI, server, setup and static assets
 ├── scripts/          # Linux installer, systemd unit and backup utility
 ├── docs/             # Complete tutorial, architecture and maintenance
-├── screenshots/      # Screenshot capture checklist
+├── screenshots/      # Application screenshots and credits
 ├── tests/            # Disposable API smoke test
 ├── package.json
 ├── README.md

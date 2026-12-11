@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.0-beta.2 — Overview redesign
+
+- Added a live quota chart, resource cards, quick actions, recent activity and folder shortcuts.
+- Retained existing authentication, server API, installation guide and storage configuration.
+- Responsive interface checked with sample data; fresh deployment remains pending.
+
 ## 0.1.0-beta.1 — DIY release candidate
 
 - Rebranded the existing V3.0.3 application to Fernbox, including title, icons and PWA metadata.
