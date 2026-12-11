@@ -1,0 +1,29 @@
+[Unit]
+Description=Fernbox private cloud
+After=network.target
+
+[Service]
+Type=simple
+User=fernbox
+Group=fernbox
+WorkingDirectory=/opt/fernbox/app
+ExecStart=/usr/bin/node /opt/fernbox/app/server.mjs
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+CapabilityBoundingSet=
+IPAddressDeny=any
+IPAddressAllow=localhost
+ReadWritePaths=/var/lib/fernbox-data
+
+[Install]
+WantedBy=multi-user.target

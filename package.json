@@ -1,0 +1,9 @@
+{
+  "name": "fernbox",
+  "version": "0.1.0-beta.1",
+  "private": true,
+  "type": "module",
+  "description": "A DIY private personal cloud with a beginner-friendly setup guide",
+  "engines": { "node": ">=22.16.0" },
+  "scripts": { "check": "node --check app/server.mjs && node --check app/app.js && node --check app/setup.mjs", "test": "python3 tests/smoke.py" }
+}
